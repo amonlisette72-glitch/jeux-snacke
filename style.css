@@ -1,0 +1,71 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background: grey;
+    color:white;
+    font-family:Arial;
+}
+
+canvas{
+    background:black;
+    border:3px solid lime;
+}
+
+.game-over-hidden {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.game-over-hidden.show {
+    display: flex;
+}
+
+.game-over-box {
+    background: #222;
+    border: 3px solid lime;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+.game-over-box h2 {
+    font-size: 36px;
+    margin: 0 0 20px 0;
+    color: lime;
+}
+
+.game-over-box p {
+    font-size: 20px;
+    margin: 0 0 30px 0;
+    color: white;
+}
+
+#restartBtn {
+    background: lime;
+    color: black;
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#restartBtn:hover {
+    background: #00ff00;
+    transform: scale(1.05);
+}
